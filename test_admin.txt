@@ -1,0 +1,3 @@
+Username: test_admin
+Password: test123
+Token: eyJzdWIiOiAidGVzdF9hZG1pbiIsICJyb2xlIjogImFkbWluIiwgImV4cCI6IDE3NzQwMTIwNjQuOTY1MywgImlhdCI6IDE3NzM5MjU2NjQuOTY1MzIzfQ==

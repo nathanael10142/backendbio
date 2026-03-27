@@ -1,0 +1,31 @@
+# UNIGOM Biométrie - Dépendances avec HEURE DE KINYUMBA
+# Fuseau horaire critique pour la paie des professeurs
+
+# Core FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.0
+python-multipart==0.0.6
+
+# Sécurité
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Configuration
+python-dotenv==1.0.0
+
+# Fichiers
+aiofiles==23.2.1
+
+# 🔥 CRITIQUE : Fuseau horaire pour KINYUMBA (CAT - UTC+2)
+pytz==2023.3
+
+# Base de données MySQL
+pymysql==1.1.0
+
+# Logging avancé
+colorlog==6.7.0
+
+# Validation et parsing
+email-validator==2.1.0

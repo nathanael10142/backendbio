@@ -1,0 +1,118 @@
+2026-03-19 22:53:39,465 - __main__ - INFO - Demarrage serveur Hikvision SDK...
+2026-03-19 22:53:39,465 - __main__.Simulator - INFO - Simulation chargement SDK Hikvision...
+2026-03-19 22:53:39,567 - __main__.Simulator - INFO - SDK simule charge avec succes
+2026-03-19 22:53:39,568 - __main__.Simulator - INFO - Simulation initialisation SDK...
+2026-03-19 22:53:39,669 - __main__.Simulator - INFO - SDK simule initialise
+2026-03-19 22:53:39,670 - __main__.Simulator - INFO - Callback configure avec succes
+2026-03-19 22:53:39,671 - __main__ - INFO - Serveur Hikvision SDK demarre
+2026-03-19 22:53:39,683 - __main__.Simulator - INFO - Demarrage simulation evenements biométriques...
+2026-03-19 22:53:39,687 - __main__ - INFO - Serveur en ecoute des événements biométriques...
+2026-03-19 22:53:39,694 - __main__ - INFO -    - SDK Hikvision simule
+2026-03-19 22:53:39,694 - __main__ - INFO -    - Callback intelligent actif
+2026-03-19 22:53:39,695 - __main__ - INFO -    - Validation Database-First
+2026-03-19 22:53:39,695 - __main__ - INFO -    - Multi-terminal supporte
+2026-03-19 22:53:39,696 - __main__ - INFO -    - Simulation evenements active
+2026-03-19 22:53:39,696 - __main__ - INFO -    - Ctrl+C pour arrêter
+2026-03-19 22:53:39,712 - __main__.CallbackProcessor - INFO - Evenement recu: 00000008 sur HIK001 a 2026-03-19 22:53:39
+2026-03-19 22:53:39,713 - __main__.DBManager - INFO - Terminal valide: HIK001 - Terminal Principal
+2026-03-19 22:53:39,713 - __main__.DBManager - INFO - Employe trouve: Alice Test (00000008)
+2026-03-19 22:53:39,713 - __main__.DBManager - INFO - Enregistrement pointage: Alice Test -> Terminal Principal
+2026-03-19 22:53:39,714 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:39
+2026-03-19 22:53:39,714 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:53:39,714 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:53:39,725 - __main__.CallbackProcessor - INFO - Pointage valide: Alice Test -> Entrée Principale (Goma)
+2026-03-19 22:53:42,795 - __main__.CallbackProcessor - INFO - Evenement recu: 00000007 sur HIK002 a 2026-03-19 22:53:42
+2026-03-19 22:53:42,795 - __main__.DBManager - INFO - Terminal valide: HIK002 - Terminal Secondaire
+2026-03-19 22:53:42,795 - __main__.DBManager - INFO - Employe trouve: Nathanael Test (00000007)
+2026-03-19 22:53:42,795 - __main__.DBManager - INFO - Enregistrement pointage: Nathanael Test -> Terminal Secondaire
+2026-03-19 22:53:42,796 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:42
+2026-03-19 22:53:42,796 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:53:42,796 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:53:42,807 - __main__.CallbackProcessor - INFO - Pointage valide: Nathanael Test -> Sortie Secours (Goma)
+2026-03-19 22:53:46,544 - __main__.CallbackProcessor - INFO - Evenement recu: 00000009 sur HIK002 a 2026-03-19 22:53:46
+2026-03-19 22:53:46,545 - __main__.DBManager - INFO - Employe trouve: Bob Test (00000009)
+2026-03-19 22:53:46,545 - __main__.DBManager - INFO - Enregistrement pointage: Bob Test -> Terminal Secondaire
+2026-03-19 22:53:46,546 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:46
+2026-03-19 22:53:46,546 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:53:46,547 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:53:46,557 - __main__.CallbackProcessor - INFO - Pointage valide: Bob Test -> Sortie Secours (Goma)
+2026-03-19 22:53:49,465 - __main__.CallbackProcessor - INFO - Evenement recu: 00000007 sur HIK001 a 2026-03-19 22:53:49
+2026-03-19 22:53:49,466 - __main__.DBManager - INFO - Employe trouve: Nathanael Test (00000007)
+2026-03-19 22:53:49,466 - __main__.DBManager - INFO - Enregistrement pointage: Nathanael Test -> Terminal Principal
+2026-03-19 22:53:49,466 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:49
+2026-03-19 22:53:49,467 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:53:49,467 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:53:49,478 - __main__.CallbackProcessor - INFO - Pointage valide: Nathanael Test -> Entrée Principale (Goma)
+2026-03-19 22:53:54,367 - __main__.CallbackProcessor - INFO - Evenement recu: 00000007 sur HIK001 a 2026-03-19 22:53:54
+2026-03-19 22:53:54,368 - __main__.DBManager - INFO - Employe trouve: Nathanael Test (00000007)
+2026-03-19 22:53:54,368 - __main__.DBManager - INFO - Enregistrement pointage: Nathanael Test -> Terminal Principal
+2026-03-19 22:53:54,369 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:54
+2026-03-19 22:53:54,369 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:53:54,369 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:53:54,380 - __main__.CallbackProcessor - INFO - Pointage valide: Nathanael Test -> Entrée Principale (Goma)
+2026-03-19 22:53:56,410 - __main__.CallbackProcessor - INFO - Evenement recu: 00000009 sur HIK002 a 2026-03-19 22:53:56
+2026-03-19 22:53:56,410 - __main__.DBManager - INFO - Employe trouve: Bob Test (00000009)
+2026-03-19 22:53:56,411 - __main__.DBManager - INFO - Enregistrement pointage: Bob Test -> Terminal Secondaire
+2026-03-19 22:53:56,411 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:56
+2026-03-19 22:53:56,411 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:53:56,411 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:53:56,423 - __main__.CallbackProcessor - INFO - Pointage valide: Bob Test -> Sortie Secours (Goma)
+2026-03-19 22:53:59,389 - __main__.CallbackProcessor - INFO - Evenement recu: 00000010 sur HIK002 a 2026-03-19 22:53:59
+2026-03-19 22:53:59,389 - __main__.DBManager - INFO - Employe trouve: Carol Test (00000010)
+2026-03-19 22:53:59,390 - __main__.DBManager - INFO - Enregistrement pointage: Carol Test -> Terminal Secondaire
+2026-03-19 22:53:59,390 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:53:59
+2026-03-19 22:53:59,390 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:53:59,391 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:53:59,401 - __main__.CallbackProcessor - INFO - Pointage valide: Carol Test -> Sortie Secours (Goma)
+2026-03-19 22:54:03,805 - __main__.CallbackProcessor - INFO - Evenement recu: 00000008 sur HIK001 a 2026-03-19 22:54:03
+2026-03-19 22:54:03,806 - __main__.DBManager - INFO - Employe trouve: Alice Test (00000008)
+2026-03-19 22:54:03,806 - __main__.DBManager - INFO - Enregistrement pointage: Alice Test -> Terminal Principal
+2026-03-19 22:54:03,806 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:03
+2026-03-19 22:54:03,806 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:54:03,807 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:54:03,817 - __main__.CallbackProcessor - INFO - Pointage valide: Alice Test -> Entrée Principale (Goma)
+2026-03-19 22:54:07,309 - __main__.CallbackProcessor - INFO - Evenement recu: 00000008 sur HIK002 a 2026-03-19 22:54:07
+2026-03-19 22:54:07,309 - __main__.DBManager - INFO - Employe trouve: Alice Test (00000008)
+2026-03-19 22:54:07,310 - __main__.DBManager - INFO - Enregistrement pointage: Alice Test -> Terminal Secondaire
+2026-03-19 22:54:07,310 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:07
+2026-03-19 22:54:07,310 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:54:07,311 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:54:07,322 - __main__.CallbackProcessor - INFO - Pointage valide: Alice Test -> Sortie Secours (Goma)
+2026-03-19 22:54:11,441 - __main__.CallbackProcessor - INFO - Evenement recu: 00000009 sur HIK002 a 2026-03-19 22:54:11
+2026-03-19 22:54:11,442 - __main__.DBManager - INFO - Employe trouve: Bob Test (00000009)
+2026-03-19 22:54:11,443 - __main__.DBManager - INFO - Enregistrement pointage: Bob Test -> Terminal Secondaire
+2026-03-19 22:54:11,443 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:11
+2026-03-19 22:54:11,444 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:54:11,444 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:54:11,455 - __main__.CallbackProcessor - INFO - Pointage valide: Bob Test -> Sortie Secours (Goma)
+2026-03-19 22:54:13,952 - __main__.CallbackProcessor - INFO - Evenement recu: 00000007 sur HIK002 a 2026-03-19 22:54:13
+2026-03-19 22:54:15,277 - __main__.DBManager - INFO - Employe trouve: Nathanael Test (00000007)
+2026-03-19 22:54:15,279 - __main__.DBManager - INFO - Enregistrement pointage: Nathanael Test -> Terminal Secondaire
+2026-03-19 22:54:15,280 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:13
+2026-03-19 22:54:15,281 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:54:15,282 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:54:15,293 - __main__.CallbackProcessor - INFO - Pointage valide: Nathanael Test -> Sortie Secours (Goma)
+2026-03-19 22:54:17,228 - __main__.CallbackProcessor - INFO - Evenement recu: 00000008 sur HIK001 a 2026-03-19 22:54:17
+2026-03-19 22:54:17,229 - __main__.DBManager - INFO - Employe trouve: Alice Test (00000008)
+2026-03-19 22:54:17,229 - __main__.DBManager - INFO - Enregistrement pointage: Alice Test -> Terminal Principal
+2026-03-19 22:54:17,230 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:17
+2026-03-19 22:54:17,230 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:54:17,231 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:54:17,242 - __main__.CallbackProcessor - INFO - Pointage valide: Alice Test -> Entrée Principale (Goma)
+2026-03-19 22:54:21,936 - __main__.CallbackProcessor - INFO - Evenement recu: 00000009 sur HIK001 a 2026-03-19 22:54:21
+2026-03-19 22:54:21,938 - __main__.DBManager - INFO - Employe trouve: Bob Test (00000009)
+2026-03-19 22:54:21,939 - __main__.DBManager - INFO - Enregistrement pointage: Bob Test -> Terminal Principal
+2026-03-19 22:54:21,940 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:21
+2026-03-19 22:54:21,941 - __main__.DBManager - INFO -    Terminal: Entrée Principale (Goma)
+2026-03-19 22:54:21,942 - __main__.DBManager - INFO -    Type: check_in
+2026-03-19 22:54:21,953 - __main__.CallbackProcessor - INFO - Pointage valide: Bob Test -> Entrée Principale (Goma)
+2026-03-19 22:54:24,623 - __main__.CallbackProcessor - INFO - Evenement recu: 00000010 sur HIK002 a 2026-03-19 22:54:24
+2026-03-19 22:54:25,637 - __main__.DBManager - INFO - Employe trouve: Carol Test (00000010)
+2026-03-19 22:54:25,639 - __main__.DBManager - INFO - Enregistrement pointage: Carol Test -> Terminal Secondaire
+2026-03-19 22:54:25,639 - __main__.DBManager - INFO -    Heure: 2026-03-19 22:54:24
+2026-03-19 22:54:25,640 - __main__.DBManager - INFO -    Terminal: Sortie Secours (Goma)
+2026-03-19 22:54:25,641 - __main__.DBManager - INFO -    Type: check_out
+2026-03-19 22:54:25,653 - __main__.CallbackProcessor - INFO - Pointage valide: Carol Test -> Sortie Secours (Goma)
+2026-03-19 22:54:25,786 - __main__.Simulator - INFO - Simulation arretee
+2026-03-19 22:54:25,786 - __main__.Simulator - INFO - SDK simule nettoye
+2026-03-19 22:54:25,787 - __main__ - INFO - Serveur arrete

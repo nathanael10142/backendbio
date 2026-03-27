@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  # Backend API Service Only
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: unigom-biometric-backend
+    ports:
+      - "8000:8000"      # FastAPI
+      - "7660:7660"      # ISUP Listener Port
+    environment:
+      - DATABASE_URL=${DATABASE_URL}
+      - DATABASE_PROD_URL=${DATABASE_PROD_URL}
+      - DATABASE_PRESENCE_URL=${DATABASE_PRESENCE_URL}
+      - JWT_SECRET_KEY=${JWT_SECRET_KEY}
+      - JWT_ALGORITHM=${JWT_ALGORITHM}
+      - JWT_EXPIRE_MINUTES=${JWT_EXPIRE_MINUTES}
+      - CORS_ORIGINS=${CORS_ORIGINS}
+      - HIKVISION_IP=${HIKVISION_IP}
+      - HIKVISION_USER=${HIKVISION_USER}
+      - HIKVISION_PASSWORD=${HIKVISION_PASSWORD}
+      - HIKVISION_TIMEOUT=${HIKVISION_TIMEOUT}
+      - EHOME_PORT=${EHOME_PORT}
+      - EHOME_SERVER_IP=${EHOME_SERVER_IP}
+      - EHOME_DEVICE_ACCOUNT=${EHOME_DEVICE_ACCOUNT}
+      - EHOME_KEY=${EHOME_KEY}
+      - CAMPUS_ID=${CAMPUS_ID}
+      - DEVICE_ID=${DEVICE_ID}
+      - DEVICE_SENDS_LOCAL_TIME=${DEVICE_SENDS_LOCAL_TIME}
+      - MAX_FAILED_ATTEMPTS=${MAX_FAILED_ATTEMPTS}
+      - LOCKOUT_MINUTES=${LOCKOUT_MINUTES}
+      - APP_NAME=${APP_NAME}
+      - ENVIRONMENT=${ENVIRONMENT}
+      - DEBUG=${DEBUG}
+      - TIMEZONE=${TIMEZONE}
+    volumes:
+      - ./logs:/app/logs
+      - ./certificates:/app/certificates:ro  # SSL certificates if needed
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+networks:
+  unigom-network:
+    driver: bridge
+
+volumes:
+  logs:
+    driver: local
+  certificates:
+    driver: local
